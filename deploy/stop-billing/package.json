@@ -1,0 +1,11 @@
+{
+  "name": "stop-billing",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "description": "Kill switch: turns off billing for the project when its budget is exceeded (see ../gcp.md).",
+  "dependencies": {
+    "@google-cloud/billing": "6.2.0",
+    "@google-cloud/functions-framework": "5.0.5"
+  }
+}

@@ -1,0 +1,10 @@
+# Keep the build context small and secrets out of the image.
+**/node_modules
+**/dist
+**/.env
+.git
+e2e
+test-results
+playwright-report
+*.log
+*.png
